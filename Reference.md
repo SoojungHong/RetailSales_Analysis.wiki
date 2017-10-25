@@ -7,3 +7,6 @@ https://stackoverflow.com/questions/9627686/plotting-dates-on-the-x-axis-with-py
 [2] Anomaly Detection 
 https://iwringer.wordpress.com/2015/11/17/anomaly-detection-concepts-and-techniques/
 
+[3] Visualization, Plotting charts 
+https://plot.ly/python/getting-started/
+
