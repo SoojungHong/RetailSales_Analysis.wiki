@@ -1,0 +1,20 @@
+Reference : 
+https://cs.nju.edu.cn/zhouzh/zhouzh.files/course/dm/reading/reading06/petrovskiy_pcs03.pdf
+
+Algorithms for Outlier detection problem : 
+The outlier detection problem is similar to the classification problem. A specific feature of the former, however, is that the great majority of the database objects being analyzed are not outliers. Moreover, in many cases, it is not a priori known what objects are outliers.
+
+we consider basic approaches used currently in data mining systems for solving the outlier.
+detection problem. Methods based on kernel functions are considered.  
+
+A traditional approach to solving the outlier detection problem is based on the construction of a probabilistic data model and the use of mathematical methods of applied statistics and probability theory. A probabilistic model can be either a priori given or automatically constructed by given data. Having constructed the probabilistic model, one sets the problem of determining whether a particular object of the data belongs to the probabilistic model or it was generated in accordance with some other distribution law. If the object does not suit the probabilistic model, it is considered to
+be an outlier. Probabilistic models are constructed with the use of standard probability distributions and their
+combinations. Sometimes, models include unknown parameters, which are determined in the course of data mining. Along with a priori given probability distributions, there exist algorithms for estimating probability distributions by empirical data.
+
+Another interesting approach to detecting outliers by statistical methods is implemented in the SmartSifter algorithm [3]. The basic idea of this algorithm is to construct a probabilistic data model based on observations.
+
+Methods for detecting outliers based on the regression analysis are also classified among statistical methods.
+The regression analysis problem consists in finding a dependence of one random variable (or a group of variables) Y on another variable (or a group of variables) X. Specifically, the problem is formulated as that of examining the conditional probability distribution Y|X
+
+Currently, so-called distance-based methods for outlier detection, which are based on the calculation of distances between objects of the database and have a clear geometric interpretation, are most popular. These methods, as a rule, calculate a function F : x -> R, anoutlier factor, which quantitatively characterizes an outlier.  distance-based methods is to define distance for heterogeneous structured data. For this purpose, methods based on kernel functions can be used. 
+
