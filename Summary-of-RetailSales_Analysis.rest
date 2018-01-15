@@ -21,5 +21,5 @@ Analysis 2. External data Augmentation
 Analysis 3. Membership and frequently purchased product
 ========================================================
 1. count the most and least frequently purchased product per membership customer
-2. recommendation of product (e.g. using collaborated filtering)
+2. recommendation of product (e.g. using collaborated filtering - find similar membership customer who have purchased similar products and suggest the product that target customer didn't purchase yet)
 
