@@ -23,3 +23,9 @@ Analysis 3. Membership and frequently purchased product
 1. count the most and least frequently purchased product per membership customer
 2. recommendation of product (e.g. using collaborated filtering - find similar membership customer who have purchased similar products and suggest the product that target customer didn't purchase yet)
 
+==============================
+Analysis 4. Find out Outlier
+==============================
+1. Find out products per season (such as summer or winter or 4 seasons)
+2. Find out outlier product and find reason why outlier products purchased
+
