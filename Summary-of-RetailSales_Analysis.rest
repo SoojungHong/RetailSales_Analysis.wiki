@@ -17,3 +17,9 @@ Analysis 2. External data Augmentation
 =======================================
 1. construct data frame using external data such as weather data or event calendar
 
+========================================================
+Analysis 3. Membership and frequently purchased product
+========================================================
+1. count the most and least frequently purchased product per membership customer
+2. recommendation of product (e.g. using collaborated filtering)
+
