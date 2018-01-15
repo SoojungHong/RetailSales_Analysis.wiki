@@ -11,3 +11,8 @@ from sklearn.linear_model import LinearRegression
 lin_reg = LinearRegression()
 lin_reg.fit(housing_prepared, housing_labels)
 print("Predictions:", lin_reg.predict(some_data_prepared))
+
+====================================================================================
+Analysis 2. External data Augmentation (for example : weather data, event calendar)
+====================================================================================
+1. construct data frame using external data such as weather data or event calendar
