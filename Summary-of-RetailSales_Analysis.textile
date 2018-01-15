@@ -1,1 +1,13 @@
 On given sales data, I have done following analysis 
+=============================================
+Analysis 1. Linear Regression of Sale amount 
+============================================= 
+1. Load file using pandas data frame 
+2. Clean the data frame
+3. Apply regression model to predict the sales amount in the future 
+(example of model)
+from sklearn.linear_model import LinearRegression
+
+lin_reg = LinearRegression()
+lin_reg.fit(housing_prepared, housing_labels)
+print("Predictions:", lin_reg.predict(some_data_prepared))
