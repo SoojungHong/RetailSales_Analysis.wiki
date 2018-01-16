@@ -29,3 +29,8 @@ Analysis 4. Find out Outlier
 1. Find out products per season (such as summer or winter or 4 seasons)
 2. Find out outlier product and find reason why outlier products purchased
 
+=======================================
+ Analysis 5. Clustering using K-Means 
+=======================================
+1. Make cluster using K-means algorithm to figure out the product groups of membership customer
+
