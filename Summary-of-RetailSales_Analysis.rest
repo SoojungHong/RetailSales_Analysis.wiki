@@ -33,4 +33,7 @@ Analysis 4. Find out Outlier
  Analysis 5. Clustering using K-Means 
 =======================================
 1. Make cluster using K-means algorithm to figure out the product groups of membership customer
+2. Using K-means algorithm, we can do anomaly detection. 
+For example, once we have clusters of given input product dataset, when there is new product data comes, 
+we can check where this new data can belong to and find out anomality.
 
